@@ -1,0 +1,22 @@
+[general]
+name=PDF Plan Placer
+qgisMinimumVersion=3.44
+qgisMaximumVersion=4.99
+description=Put the lines of a CAD or plan PDF on the map, in the right place, with their PDF layers.
+about=Opens the drawn lines of a PDF plan as map layers, even when the PDF stores no map location. Click 2 or more matching spots, on the plan and on the map, and the plugin moves, turns and scales the whole plan at once. The plan keeps its shape, its colors and its PDF layer names. When the PDF stores a location, no clicks are necessary.
+	What it cannot do: it does not read scans, and it does not keep text as text.
+	QGIS already opens many PDFs that hold both layers and a location. This plugin is for the others, such as plans from CAD programs. PdfExtract also reads PDF lines. The difference here is that you place every layer of the plan in one step, next to the map.
+	Needs the free Python library PyMuPDF. The plugin QPIP offers to install it. All work happens on your own computer: the plugin sends nothing.
+version=0.1.0
+author=CaptainMittens
+email=
+homepage=https://pdf-plan-to-gis.pages.dev/qgis-plugin
+repository=https://github.com/CaptainMittens/pdf-plan-placer
+tracker=https://github.com/CaptainMittens/pdf-plan-placer/issues
+tags=pdf,cad,georeferencing,import,vector,plan,engineering
+category=Vector
+icon=icon.png
+experimental=True
+deprecated=False
+hasProcessingProvider=no
+plugin_dependencies=qpip
