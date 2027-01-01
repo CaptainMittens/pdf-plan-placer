@@ -42,6 +42,7 @@ The plugin works on your own computer. It sends nothing.
 ## For developers
 
 Run the tests with the Python of QGIS: `python -m unittest discover -t . -s tests`.
+Before a push, `scripts/pre-push-check.sh` runs these tests and the style and security checks.
 Build the plugin file with `bash scripts/package.sh <contact email>`.
 
 ## License
